@@ -1,4 +1,4 @@
-# create-meisdalen-express
+# meisdalen-express
 
 Minimal Express 5 + TypeScript generator.
 
@@ -7,13 +7,13 @@ Minimal Express 5 + TypeScript generator.
 Requires Node.js >= 20 and npm (which provides `npx`).
 
 ```bash
-npx meisdalen-express my-api
-cd my-api
+npx meisdalen-express <project_name>
+cd <project_name>
 npm run dev
 ```
 
 To skip automatic dependency installation:
 
 ```bash
-npx meisdalen-express my-api --no-install
+npx meisdalen-express <project_name> --no-install
 ```
