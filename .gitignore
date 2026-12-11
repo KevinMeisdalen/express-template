@@ -1,0 +1,7 @@
+node_modules/
+dist/
+template/generated/
+template/src/generated/
+.env
+.DS_Store
+*.log

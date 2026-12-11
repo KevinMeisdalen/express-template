@@ -1,0 +1,21 @@
+{
+  "name": "meisdalen-express",
+  "version": "0.1.0",
+  "description": "Minimal Express, tsoa, and Swagger template",
+  "license": "UNLICENSED",
+  "bin": {
+    "meisdalen-express": "bin/cli.js"
+  },
+  "files": ["bin", "template", "README.md"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "install:template": "npm --prefix template install",
+    "generate": "npm --prefix template run generate",
+    "dev": "npm --prefix template run dev",
+    "build": "npm --prefix template run build",
+    "start": "npm --prefix template run start",
+    "start:prod": "npm --prefix template run start:prod"
+  }
+}
