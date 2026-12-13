@@ -7,4 +7,4 @@ const source = path.resolve(__dirname, '..', 'template');
 const target = path.resolve(process.argv[2] ?? '.');
 
 fs.cpSync(source, target, { recursive: true, force: false });
-console.log(`Copied the Express + tsoa starter template to ${target}`);
+console.log(`Copied the Express + nodox starter template to ${target}`);

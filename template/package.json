@@ -1,24 +1,22 @@
 {
   "name": "meisdalen-express",
-  "version": "0.1.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Minimal Express + tsoa starter application",
+  "description": "Minimal Express + nodox starter application",
   "scripts": {
-    "generate": "tsoa spec-and-routes",
-    "dev": "npm run generate && tsx watch src/server.ts",
-    "build": "npm run generate && tsc -p tsconfig.json",
-    "start": "npm run generate && tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/server.ts",
+    "docs:export": "nodox export --format both --out openapi --url http://localhost:3000",
     "start:prod": "node dist/server.js"
   },
   "dependencies": {
     "express": "^5.1.0",
-    "swagger-ui-express": "^5.0.1"
+    "nodox-cli": "^1.2.1"
   },
   "devDependencies": {
     "@types/express": "^5.0.5",
     "@types/node": "^24.10.1",
-    "@types/swagger-ui-express": "^4.1.8",
-    "tsoa": "^6.6.0",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   }
